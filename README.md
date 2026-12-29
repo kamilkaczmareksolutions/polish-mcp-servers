@@ -4,6 +4,8 @@
 [![npm](https://img.shields.io/npm/v/polish-mcp-servers)](https://www.npmjs.com/package/polish-mcp-servers)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kamilkaczmareksolutions-polish-mcp-servers-356ec026/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kamilkaczmareksolutions-polish-mcp-servers-356ec026)
+
 **Give Claude, Cursor or any MCP client one-command access to Polish public data: statutes, court judgments, KRS companies, company lookup by NIP/REGON, CEIDG sole proprietorships, tenders, MSiG company announcements, Ukraine Prozorro tenders, building permits, land parcels, EV chargers, electricity prices and more (17 tools).**
 
 ![Demo: an MCP client lists the 13 tools over stdio, then calls polish-new-companies-krs and gets one company back as JSON {items, truncated}](docs/demo.gif)
